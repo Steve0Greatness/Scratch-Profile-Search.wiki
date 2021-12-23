@@ -1,0 +1,1 @@
+This is the wiki of the Scratch Profile Search.
